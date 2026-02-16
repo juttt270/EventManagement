@@ -1,0 +1,88 @@
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+            padding: 2rem;
+        }
+        .event-title{
+            background-color: #f82249;
+            height: 80px;
+            padding-top: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+        .manage-card {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-left: 244px;
+        }
+        h1 {
+            color: #f82249;
+            margin-bottom: 1.5rem;
+        }
+        .table-responsive {
+            margin-top: 1rem;
+        }
+        .table th {
+            color: #333;
+            font-weight: bold;
+        }
+        .btn-outline-primary {
+            border-color: #f82249;
+            color: #f82249;
+        }
+        .btn-outline-primary:hover {
+            background-color: #f82249;
+            color: #fff;
+        }
+        .btn-outline-danger {
+            border-color: #dc3545;
+            color: #dc3545;
+        }
+        .btn-outline-danger:hover {
+            background-color: #dc3545;
+            color: #fff;
+        }
+        .btn-outline-warning {
+            border-color: #ffc107;
+            color: #ffc107;
+        }
+        .btn-outline-warning:hover {
+            background-color: #ffc107;
+            color: #fff;
+        }
+        .badge-pending {
+            background-color: #ffc107;
+            color: #333;
+        }
+        .badge-approved {
+            background-color: #28a745;
+            color: #fff;
+        }
+        .badge-rejected {
+            background-color: #dc3545;
+            color: #fff;
+        }
+        .search-bar {
+            max-width: 400px;
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 576px) {
+            .manage-card {
+                padding: 1rem;
+            }
+            .btn-sm {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.75rem;
+            }
+            .btn i {
+                margin-right: 0;
+            }
+            .btn span {
+                display: none;
+            }
+        }

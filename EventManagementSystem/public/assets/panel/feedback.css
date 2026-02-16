@@ -1,0 +1,153 @@
+/* Common styles */
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+            padding: 2rem;
+            align-items: left;
+        }
+        h1 {
+            color: #f82249;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .container{
+            margin-left: 200px;
+            
+        }
+
+        .feed{
+            width: 960px;
+            background-color: #f82249;
+            height: 80px;
+            padding-top: 15px;
+            padding-left: 90px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            margin-left: 260px;
+            font-size: 36px;
+        }
+
+        /* Feedback Overview Section Styles */
+        .overview-card {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            background-color: #fff;
+            text-align: center;
+            transition: transform 0.2s;
+            padding-inline: 0px;
+            margin-left: 250px;
+            
+        }
+
+
+        .overview-card:hover {
+            transform: translateY(-5px);
+        }
+        .overview-card i {
+            color: #f82249;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .overview-card h5 {
+            color: #333;
+            font-weight: bold;
+        }
+        .overview-card p {
+            font-size: 1.5rem;
+            color: #f82249;
+            margin: 0;
+        }
+
+        /* Feedback List Section Styles */
+        .feedback-card {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            background-color: #fff;
+            margin-top: 2rem;
+            margin-left: 250px;
+        }
+        .feedback-card .search-bar {
+            max-width: 400px;
+            margin-bottom: 1.5rem;
+        }
+        .feedback-card .table-responsive {
+            margin-top: 1rem;
+        }
+        .feedback-card .table th {
+            color: #333;
+            font-weight: bold;
+        }
+        .feedback-card .badge-pending {
+            background-color: #ffc107;
+            color: #333;
+        }
+        .feedback-card .badge-reviewed {
+            background-color: #28a745;
+            color: #fff;
+        }
+        .feedback-card .btn-reply {
+            background-color: #f82249;
+            border-color: #f82249;
+            color: #fff;
+        }
+        .feedback-card .btn-reply:hover {
+            background-color: #d41c3e;
+            border-color: #d41c3e;
+        }
+        .feedback-card .btn-outline-dark {
+            border-color: #333;
+            color: #333;
+        }
+        .feedback-card .btn-outline-dark:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Modal Styles */
+        .modal-content {
+            border-radius: 10px;
+        }
+        .modal-header {
+            border-bottom: 1px solid #dee2e6;
+        }
+        .modal-title {
+            color: #f82249;
+        }
+        .modal-body .feedback-details p {
+            margin: 0.5rem 0;
+            color: #333;
+        }
+        .modal-body .form-label {
+            color: #333;
+            font-weight: bold;
+        }
+        .modal-footer .btn-reply {
+            background-color: #f82249;
+            border-color: #f82249;
+            color: #fff;
+        }
+        .modal-footer .btn-reply:hover {
+            background-color: #d41c3e;
+            border-color: #d41c3e;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .overview-card, .feedback-card {
+                padding: 1rem;
+            }
+            .btn-sm {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.75rem;
+            }
+            .btn i {
+                margin-right: 0;
+            }
+            .btn span {
+                display: none;
+            }
+        }

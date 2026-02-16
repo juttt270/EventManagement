@@ -1,0 +1,107 @@
+/* Common styles */
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+            padding: 2rem;
+        }
+        h1 {
+            color: #f82249;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .cert{
+            width: 960px;
+            background-color: #f82249;
+            height: 80px;
+            padding-top: 15px;
+            padding-left: 90px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            margin-left: 260px;
+            font-size: 36px;
+        }
+        /* Upload Certificate Section Styles */
+        .upload-card {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            background-color: #fff;
+            margin-bottom: 2rem;
+            margin-left: 225px;
+        }
+        .upload-card .btn-upload {
+            background-color: #f82249;
+            border-color: #f82249;
+            color: #fff;
+        }
+        .upload-card .btn-upload:hover {
+            background-color: #d41c3e;
+            border-color: #d41c3e;
+        }
+        .upload-card .form-check-label {
+            color: #333;
+        }
+
+        /* Participant Certificates Section Styles */
+        .certificates-card {
+            width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            background-color: #fff;
+            margin-left: 10px;
+        }
+        .certificates-card .btn-export {
+            background-color: #f82249;
+            border-color: #f82249;
+            color: #fff;
+        }
+        .certificates-card .btn-export:hover {
+            background-color: #d41c3e;
+            border-color: #d41c3e;
+        }
+        .certificates-card .btn-outline-primary {
+            border-color: #f82249;
+            color: #f82249;
+        }
+        .certificates-card .btn-outline-primary:hover {
+            background-color: #f82249;
+            color: #fff;
+        }
+        .certificates-card .table-responsive {
+            margin-top: 1rem;
+        }
+        .certificates-card .table th {
+            color: #333;
+            font-weight: bold;
+        }
+        .certificates-card .badge-warning {
+            background-color: #ffc107;
+            color: #333;
+        }
+        .certificates-card .badge-success {
+            background-color: #28a745;
+            color: #fff;
+        }
+        .certificates-card .search-bar {
+            max-width: 400px;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .upload-card, .certificates-card {
+                padding: 1rem;
+            }
+            .btn-sm {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.75rem;
+            }
+            .btn i {
+                margin-right: 0;
+            }
+            .btn span {
+                display: none;
+            }
+        }

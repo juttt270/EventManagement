@@ -1,0 +1,39 @@
+body {
+      background-color: #f8f9fa;
+      font-family: 'Arial', sans-serif;
+      padding-top: 30px; /* Prevent content from hiding under fixed navbar */
+    }
+
+    .profile h5{
+            background-color: #f82249;
+            height: 80px;
+            border-radius: 5px;
+            padding-top: 15px;
+            font-size: 35px;
+            margin-bottom: 30px;
+            
+            
+    }
+
+    
+    .card {
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+    .btn-primary {
+      background-color: var(--primary-color);
+      border-color: var(--primary-color);
+    }
+    .btn-primary:hover {
+      background-color: #d41e3f;
+      border-color: #d41e3f;
+    }
+ 
+
+    @media (max-width: 576px) {
+      .btn-full-width {
+        width: 100%;
+      }
+    }

@@ -1,0 +1,99 @@
+ /* Common styles */
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+            padding: 2rem;
+        }
+        .attend {
+            width: 900px;
+            background-color: #f82249;
+            height: 80px;
+            padding-top: 15px;
+            padding-left: 90px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            margin-left: 260px;
+            font-size: 36px;
+        }
+
+        /* QR Scanner Section Styles */
+        .scanner-card {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            background-color: #fff;
+            margin-bottom: 2rem;
+            margin-left: 220px;
+        }
+        .scanner-card .qr-placeholder {
+            border: 2px dashed #ccc;
+            background-color: #f9f9f9;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .scanner-card .btn-outline-primary {
+            border-color: #f82249;
+            color: #f82249;
+        }
+        .scanner-card .btn-outline-primary:hover {
+            background-color: #f82249;
+            color: #fff;
+        }
+
+        /* Attendance Report Section Styles */
+        .report-card {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            background-color: #fff;
+            margin-left: 10px;
+        }
+        .report-card .btn-export {
+            background-color: #f82249;
+            border-color: #f82249;
+            color: #fff;
+        }
+        .report-card .btn-export:hover {
+            background-color: #d41c3e;
+            border-color: #d41c3e;
+        }
+        .report-card .table-responsive {
+            margin-top: 1rem;
+        }
+        .report-card .table th {
+            color: #333;
+            font-weight: bold;
+        }
+        .report-card .badge-success {
+            background-color: #28a745;
+            color: #fff;
+        }
+        .report-card .badge-danger {
+            background-color: #dc3545;
+            color: #fff;
+        }
+        .report-card .search-bar {
+            max-width: 400px;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .scanner-card, .report-card {
+                padding: 1rem;
+            }
+            .scanner-card .qr-placeholder {
+                height: 150px;
+                font-size: 0.9rem;
+            }
+            .btn-sm {
+                padding: 0.25rem 0.5rem;
+                font-size: 0.75rem;
+            }
+        }
